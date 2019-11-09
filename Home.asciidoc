@@ -1,0 +1,3 @@
+Welcome to the https://github.com/Cristie/yeoman[yeoman] wiki.
+
+Copyright (c) Christine Sindelar. All Rights Reserved
